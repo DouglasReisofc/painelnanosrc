@@ -1,0 +1,17 @@
+version: 2.12.1
+apkFileName: Painel_Nano.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 14
+  targetSdkVersion: 35
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 1250
+  versionName: 2.5
+doNotCompress:
+- png
+- resources.arsc
+- assets/xposed_init

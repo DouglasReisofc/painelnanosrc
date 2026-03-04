@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/j"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:icon="@drawable/logo_global" android:persistent="false" android:title="@string/a8" android:selectable="false" android:key="top_info" />
+    <PreferenceCategory android:title="@string/a5">
+        <Preference android:icon="@android:drawable/ic_menu_manage" android:title="@string/hm" android:key="app_language_change" android:summary="@string/hn" />
+        <Preference android:icon="@android:drawable/ic_menu_agenda" android:title="@string/cd" android:key="window_whitelist" android:summary="@string/cc" />
+        <PreferenceScreen android:icon="@android:drawable/ic_menu_crop" android:title="@string/be" android:summary="@string/bd">
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/bc" android:key="window_portrait_width" android:summary="@string/bb" defaultValue="540" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/b9" android:key="window_portrait_height" android:summary="@string/b8" defaultValue="960" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_set_as" android:title="@string/b7" android:key="app_dpi" android:summary="@string/b6" defaultValue="0" />
+        </PreferenceScreen>
+        <PreferenceScreen android:icon="@android:drawable/ic_menu_directions" android:title="@string/ba" android:summary="@string/b_">
+            <SwitchPreference android:icon="@android:drawable/ic_menu_close_clear_cancel" android:title="@string/bk" android:key="window_hide_titlebar" android:summary="@string/bj" android:defaultValue="false" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_edit" android:title="@string/c5" android:key="window_titlebar_size" android:summary="@string/c4" defaultValue="32" />
+            <com.skyolin.helper.preferences.WidgetNumberPicker android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/bn" android:key="window_border_thickness" android:summary="@string/bm" defaultValue="0" maximum="100" minimum="0" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_crop" android:title="@string/ca" android:key="window_triangle_size" android:summary="@string/c_" defaultValue="32" />
+            <com.skyolin.helper.preferences.WidgetFloatPercentage android:icon="@android:drawable/ic_menu_slideshow" android:title="@string/c7" android:key="window_triangle_alpha" android:summary="@string/c6" defaultValue="0.1" maximum="1" minimum="0" />
+            <SwitchPreference android:icon="@android:drawable/ic_menu_more" android:title="@string/c9" android:key="window_triangle_long_press" android:summary="@string/c8" android:defaultValue="false" />
+            <SwitchPreference android:icon="@android:drawable/ic_menu_rotate" android:title="@string/bt" android:key="window_resizing_live_updating" android:summary="@string/bs" android:defaultValue="false" />
+        </PreferenceScreen>
+        <PreferenceScreen android:icon="@drawable/lightning_icon" android:title="@string/b1" android:summary="@string/b0">
+            <SwitchPreference android:icon="@android:drawable/ic_menu_view" android:title="@string/c3" android:key="show_button" android:summary="@string/c2" android:defaultValue="true" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/b3" android:key="float_button_width" android:summary="@string/b2" defaultValue="40" />
+            <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/az" android:key="float_button_height" android:summary="@string/ay" defaultValue="40" />
+            <com.skyolin.helper.preferences.WidgetFloatPercentage android:icon="@android:drawable/ic_menu_slideshow" android:title="@string/ax" android:key="float_button_alpha" android:summary="@string/aw" defaultValue="0.65" maximum="1" minimum="0" />
+        </PreferenceScreen>
+        <ListPreference android:icon="@android:drawable/ic_menu_always_landscape_portrait" android:entries="@array/b" android:title="@string/bz" android:key="app_orientation" android:summary="@string/by" android:defaultValue="0" android:entryValues="@array/c" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/g">
+        <Preference android:icon="@android:drawable/ic_menu_delete" android:title="@string/av" android:key="window_blacklist" android:summary="@string/au" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/ho">
+        <Preference android:icon="@drawable/tiktok_icon" android:persistent="false" android:title="@string/a8" android:key="visit_home" android:summary="@string/a7">
+            <intent android:action="android.intent.action.VIEW" android:data="https://www.tiktok.com/@douglasreis.dev" />
+        </Preference>
+        <Preference android:icon="@android:drawable/ic_menu_camera" android:persistent="false" android:title="@string/hq" android:key="visit_instagram" android:summary="@string/hs">
+            <intent android:action="android.intent.action.VIEW" android:data="https://www.instagram.com/douglasreis.dev/" />
+        </Preference>
+        <Preference android:icon="@android:drawable/ic_menu_send" android:persistent="false" android:title="@string/hr" android:key="visit_whatsapp_channel" android:summary="@string/ht">
+            <intent android:action="android.intent.action.VIEW" android:data="https://whatsapp.com/channel/0029VbCBPsX1dAvzDjlx2G2i" />
+        </Preference>
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">Отмена</string>
+    <string name="b">Закрыть приложение</string>
+    <string name="c">Подтвердить</string>
+    <string name="d">О приложении</string>
+    <string name="e">Модуль активирован.</string>
+    <string name="f">Добавить</string>
+    <string name="g">Список добавленных приложений</string>
+    <string name="h">Anti list</string>
+    <string name="i">Режим мультиоконности в Android 4.0.3 - 6.0.x (Перевод Tysontl2007)</string>
+    <string name="j">Painel Nano</string>
+    <string name="k">Список приложений</string>
+    <string name="l">Применить</string>
+    <string name="m">(Нажмите для настройки)</string>
+    <string name="n">➙</string>
+    <string name="o">Закрыть навсегда</string>
+    <string name="p">Напомнить позже</string>
+    <string name="q">Цвет Hex</string>
+    <string name="r">Значение по умолчанию</string>
+    <string name="s">Предупреждение!: Модуль отключен в Xposed!</string>
+    <string name="t">Полностью закрыть</string>
+    <string name="u">Закрыть</string>
+    <string name="v">Закрыть корректно</string>
+    <string name="w">Скрыть заголовок</string>
+    <string name="x">Увеличить</string>
+    <string name="y">Уменьшить</string>
+    <string name="z">Сбросить</string>
+    <string name="a0">Передвинуть &amp; Изменить размер</string>
+    <string name="a1">Восстановить</string>
+    <string name="a2">Show Title Bar</string>
+    <string name="a3">"Перетащите треугольник для изменения размера
+Перетащите правый нижний угол
+Нажмите галочку, чтобы закончить"</string>
+    <string name="a4">Прозрачность</string>
+    <string name="a5">Настройка приложения</string>
+    <string name="a6">Помощь</string>
+    <string name="a7">TikTok разработчика: @douglasreis.dev</string>
+    <string name="a8">Открыть TikTok</string>
+    <string name="a9">Предупреждение: нужна перезагрузка!</string>
+    <string name="a_">Верхний левый угол</string>
+    <string name="aa">По умолчанию(0,0)</string>
+    <string name="ab">Сверху по центру</string>
+    <string name="ac">Правый угол</string>
+    <string name="ad">Левый угол</string>
+    <string name="ae">По центру</string>
+    <string name="af">Справа по центру</string>
+    <string name="ag">Левый Угол Внизу</string>
+    <string name="ah">Внизу по центру</string>
+    <string name="ai">Правый угол нижней части</string>
+    <string name="aj">Автоматичекси</string>
+    <string name="ak">По умолчанию</string>
+    <string name="al">Ландшафтная</string>
+    <string name="am">Портретная</string>
+    <string name="an">"Включите первый флажок, если вы хотите добавить приложение в список
+
+Включить второй флажок, если вы хотите заставить приложение открываться в плавающем окне при любом способе запуска. В противном случае приложение будет открываться в режиме мультиоконности только из плавающего окна SkyolinHelper."</string>
+    <string name="ao">Обновить ресурсы</string>
+    <string name="ap">Обновить ресурсы</string>
+    <string name="aq">DPI для приложения. 0 - по умолчанию. -1 - не изменится</string>
+    <string name="ar">DPI</string>
+    <string name="as">"Недавно добавленные приложения должны быть принудительно закрыты чтобы изменения вступили в силу.
+Вы можете нажать на иконку приложения чтобы закрыть приложение."</string>
+    <string name="at">"There was an error opening the App Info.
+This is the error.
+
+"</string>
+    <string name="au">Редактирование списка добавленных приложений</string>
+    <string name="av">Добавленные приложения</string>
+    <string name="aw">Прозрачность плавающей кнопки</string>
+    <string name="ax">Прозрачность</string>
+    <string name="ay">Высота плавающей кнопки</string>
+    <string name="az">Высота</string>
+    <string name="b0">Настройки плавающей кнопки</string>
+    <string name="b1">Плавающая кнопка</string>
+    <string name="b2">Ширина плавающей кнопки</string>
+    <string name="b3">Ширина</string>
+    <string name="b4">Открывать приложение в окне только с плавающей кнопки</string>
+    <string name="b5">Плавающая кнопка</string>
+    <string name="b6">DPI для окон по умолчанию. 0 - по умолчанию</string>
+    <string name="b7">DPI по умолчанию</string>
+    <string name="b8">Высота окна по умолчанию для всех приложений</string>
+    <string name="b9">Высота по умолчанию</string>
+    <string name="b_">Настройка заголовка, треугольника и границы приложения</string>
+    <string name="ba">Прозрачность и размер заголовка</string>
+    <string name="bb">Ширина окна по умолчанию для всех приложений</string>
+    <string name="bc">Ширина по умолчанию</string>
+    <string name="bd">Размер и DPI окна по умолчанию</string>
+    <string name="be">Размер окна по умолчанию для всех приложений</string>
+    <string name="bf">Положение всплывающего окна</string>
+    <string name="bg">Положение</string>
+    <string name="bh">Высота окна. 0 - по умолчанию</string>
+    <string name="bi">Высота</string>
+    <string name="bj">Скрытие заголовка в правый угол (долгое нажатие в правом нижнем углу, откроет меню)</string>
+    <string name="bk">Скрыть заголовок</string>
+    <string name="bl">Основные настройки</string>
+    <string name="bm">Толщина границы окна в пикселях</string>
+    <string name="bn">Толщина границы окна</string>
+    <string name="bo">Автоопределение цвет для заголовка.</string>
+    <string name="bp">Смарт-цвет</string>
+    <string name="bq">Использовать пользовательский цвет для заголовка.</string>
+    <string name="br">Пользовательский цвет заголовка</string>
+    <string name="bs">Немедленно изменить размер окна. (Может снизить производительность)</string>
+    <string name="bt">Измененить размера окна сразу</string>
+    <string name="bu">Вручную выбрать цвет для заголовка</string>
+    <string name="bv">Пользовательский цвет</string>
+    <string name="bw">Разрешить изменение окна находу.</string>
+    <string name="bx">Прозрачность и Размер окна</string>
+    <string name="by">Выбрать ориентацию экрана</string>
+    <string name="bz">Ориентация</string>
+    <string name="c0">Предотвращать закрытие приложений системой</string>
+    <string name="c1">Предотвращать закрытие</string>
+    <string name="c2">Показать плавающую кнопку</string>
+    <string name="c3">Плавающая кнопка</string>
+    <string name="c4">Высота заголовка окна</string>
+    <string name="c5">Размер заголовка</string>
+    <string name="c6">Прозрачность треугольника</string>
+    <string name="c7">Треугольник для изменения размера окна</string>
+    <string name="c8">Длительно нажмите в правом углу, чтобы скрыть заголовок</string>
+    <string name="c9">Включить длительное нажатие</string>
+    <string name="c_">Размер угла треугольника</string>
+    <string name="ca">Размер треугольника</string>
+    <string name="cb">"Недавно добавленные приложения должны быть принудительно закрыты, чтобы изменения вступили в силу.
+(Вы можете нажать на значок приложения, чтобы закрыть приложение принудительно)"</string>
+    <string name="cc">Выбрать из списка приложение(я), для открытия в режиме мультиоконности</string>
+    <string name="cd">Приложения</string>
+    <string name="ce">Ширина окна. 0 - по умолчанию</string>
+</resources>

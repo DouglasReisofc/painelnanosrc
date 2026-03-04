@@ -1,0 +1,135 @@
+Manifest-Version: 1.0
+Created-By: 1.8.0_60 (Oracle Corporation)
+
+Name: AndroidManifest.xml
+SHA1-Digest: KSDjw06+dyNalUt0+ZMdKhb9HPE=
+
+Name: r/d/j.png
+SHA1-Digest: jhVLFqW1Cki+7Ds3yhd2GjXV1UA=
+
+Name: r/a/c.9.png
+SHA1-Digest: RGvCjNIPYcwrInrTnX2uxQsGP8c=
+
+Name: r/e/a.xml
+SHA1-Digest: E4B4chl3aGKnTg710R3KhMX8mUI=
+
+Name: r/e/f.xml
+SHA1-Digest: N8r9MUpBd4NsFgtRt5UleH4Umqw=
+
+Name: r/a/e.9.png
+SHA1-Digest: 9o9sOyaxELnMirn8bu6oeg3Z0vg=
+
+Name: r/b/j.png
+SHA1-Digest: crqdnMk+TRGMzlQuZzFALh2fs+g=
+
+Name: r/e/j.xml
+SHA1-Digest: aurL4QmGprKC0wgEIs+1VFr4xfI=
+
+Name: r/c/l.png
+SHA1-Digest: tHPxxIvMXdIvkQykyUPCWgj8T6o=
+
+Name: r/d/i.png
+SHA1-Digest: 1ml/oJHeg9nKTGEOaAekMibEBDs=
+
+Name: r/a/a.xml
+SHA1-Digest: ZN0lsz3n13Mq8zC1xceqORA4oNI=
+
+Name: r/a/g.9.png
+SHA1-Digest: XOPzAP2DNpcDjdHh9y2iv4PT36k=
+
+Name: r/e/b.xml
+SHA1-Digest: dhNQ58I8C4gCU6ruKhsBwVMgbUE=
+
+Name: r/e/g.xml
+SHA1-Digest: 1MLRrO7F1hQOV34bGyTHlC6+eRI=
+
+Name: r/e/k.xml
+SHA1-Digest: lSeU+O5iTTrYMCxjYECHiU6jgUs=
+
+Name: r/c/k.png
+SHA1-Digest: crqdnMk+TRGMzlQuZzFALh2fs+g=
+
+Name: r/e/o.xml
+SHA1-Digest: KJiE+vnuBxITLgyCBPr6qwNglNQ=
+
+Name: r/a/d.9.png
+SHA1-Digest: n4f+/GPS7l+IjTot/XqwPE3TPRk=
+
+Name: r/b/i.png
+SHA1-Digest: MPXKE1ObC3EAr2Li5CZ/+AV9aDM=
+
+Name: r/e/h.xml
+SHA1-Digest: E5O0YH7MDtIyS3BkN8q6/XgKzI0=
+
+Name: r/b/m.png
+SHA1-Digest: 2qWdmzo1m9VYIo6TvhWz11cQCvc=
+
+Name: r/d/l.png
+SHA1-Digest: AC2yRdafxaNzf/NJcUzKBD33K94=
+
+Name: r/c/j.png
+SHA1-Digest: AcTFlJJa6cAY8cJKHZz5I+nFCAc=
+
+Name: r/e/c.xml
+SHA1-Digest: 93kpg3cBV3x/FB2m53DZC0iOe5g=
+
+Name: r/a/b.9.png
+SHA1-Digest: 9pGYE/LWyVHC7TV26O7A+mUvbIQ=
+
+Name: r/f/a.xml
+SHA1-Digest: 9rWzodfnQ1LszPZjqe1ott5dzRM=
+
+Name: r/d/m.png
+SHA1-Digest: JLMPFijwXtJtMIWJCjopGfmTS90=
+
+Name: r/a/f.9.png
+SHA1-Digest: 5O4Q9IPow9jP0avynmnj+YNBhpM=
+
+Name: r/e/l.xml
+SHA1-Digest: XaMjdOQ/2B69y+YY6zINNB4A4l8=
+
+Name: r/e/n.xml
+SHA1-Digest: jvz1BZ55AI+PHByTkpYr86pEzOY=
+
+Name: r/c/i.png
+SHA1-Digest: zZ1aqN4v3Bup1rYMHOy+W/qKq2k=
+
+Name: r/d/k.png
+SHA1-Digest: a92+o69oEmwY8vEd0YLTJX1uCCU=
+
+Name: r/b/l.png
+SHA1-Digest: 4tV7ZORuoREdl6+yYJb4qfjKMr0=
+
+Name: r/e/i.xml
+SHA1-Digest: ypkOQ+gCSeeC1vO8c6LcrMNLUI0=
+
+Name: r/e/d.xml
+SHA1-Digest: 2b2/VRuA5VplG7DXXW7AqRP0rWM=
+
+Name: r/e/e.xml
+SHA1-Digest: PHOgHLfslYt4UkQCIyIl0Aso0nk=
+
+Name: resources.arsc
+SHA1-Digest: CdNek3HVvWufgTGghkmN3aOWOeo=
+
+Name: r/a/h.9.png
+SHA1-Digest: 3JuMV1rYloWcsrcV8EUidRnzu34=
+
+Name: assets/xposed_init
+SHA1-Digest: lTby1weVhFjmkewSKYMN+b+bd8E=
+
+Name: classes.dex
+SHA1-Digest: hCA36VshmM4liOfO+ngV97l0PJs=
+
+Name: r/c/m.png
+SHA1-Digest: 0eW79zeSS1/9AbGFEbvee+TcF3U=
+
+Name: r/b/k.png
+SHA1-Digest: jhVLFqW1Cki+7Ds3yhd2GjXV1UA=
+
+Name: r/f/b.xml
+SHA1-Digest: z6uvfGIB//7I1ErVKpeV8JUY6yk=
+
+Name: r/e/m.xml
+SHA1-Digest: 4X9r4I+ouZVh6LINRHoRwPcsD4s=
+

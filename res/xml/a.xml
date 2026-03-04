@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/j"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreference android:icon="@drawable/lightning_icon" android:title="@string/b5" android:key="floating_enabled" android:summary="@string/b4" android:defaultValue="false" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/cf" android:key="window_portrait_width" android:summary="@string/ce" defaultValue="0" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/bi" android:key="window_portrait_height" android:summary="@string/bh" defaultValue="0" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_set_as" android:title="@string/ar" android:key="app_dpi" android:summary="@string/aq" defaultValue="0" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_view" android:title="@string/h0" android:key="game_keep_screen_on" android:summary="@string/h1" android:defaultValue="true" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_crop" android:title="@string/h2" android:key="game_auto_hide_fullscreen" android:summary="@string/h3" android:defaultValue="true" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_directions" android:title="@string/h4" android:key="game_force_ltr" android:summary="@string/h5" android:defaultValue="false" />
+    <SwitchPreference android:icon="@android:drawable/ic_lock_lock" android:title="@string/h6" android:key="float_button_lock_position" android:summary="@string/h7" android:defaultValue="false" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_compass" android:title="@string/h8" android:key="float_button_aim_helper" android:summary="@string/h9" android:defaultValue="false" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_mylocation" android:title="@string/h_" android:key="aim_helper_ruler_live" android:summary="@string/ha" android:defaultValue="false" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_edit" android:title="@string/hb" android:key="aim_helper_offset_x" android:summary="@string/hc" defaultValue="0" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_edit" android:title="@string/hd" android:key="aim_helper_offset_y" android:summary="@string/he" defaultValue="0" />
+    <com.skyolin.helper.preferences.WidgetEdit android:icon="@android:drawable/ic_menu_manage" android:title="@string/hf" android:key="aim_helper_preset" android:summary="@string/hg" defaultValue="0" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_gallery" android:title="@string/hh" android:key="float_button_crosshair_mode" android:summary="@string/hi" android:defaultValue="false" />
+    <com.skyolin.helper.preferences.ColorPicker android:icon="@android:drawable/ic_menu_edit" android:title="@string/hj" android:key="float_button_crosshair_color" android:summary="@string/hk" defaultValue="00FF00" />
+    <com.skyolin.helper.preferences.WidgetGravityChooser android:icon="@android:drawable/ic_menu_compass" android:title="@string/bg" android:key="window_gravity" android:summary="@string/bf" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_directions" android:title="@string/bx" android:key="window_movable" android:summary="@string/bw" android:defaultValue="true" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_manage" android:title="@string/br" android:key="window_tinted_title_enabled" android:summary="@string/bq" android:defaultValue="true" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_manage" android:title="@string/bp" android:key="window_tinted_auto_enabled" android:summary="@string/bo" android:defaultValue="true" />
+    <com.skyolin.helper.preferences.ColorPicker android:icon="@android:drawable/ic_menu_edit" android:title="@string/bv" android:key="window_titlebar_color" android:summary="@string/bu" defaultValue="303030" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_revert" android:title="@string/ap" android:key="adv_resource" android:summary="@string/ao" android:defaultValue="false" />
+    <SwitchPreference android:icon="@android:drawable/ic_menu_close_clear_cancel" android:title="@string/c1" android:key="prevent_killing" android:summary="@string/c0" android:defaultValue="false" />
+</PreferenceScreen>

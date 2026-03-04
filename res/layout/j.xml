@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:background="@android:drawable/toast_frame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:typeface="sans" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Transparency" android:layout_alignParentLeft="true" android:layout_alignParentTop="false" android:layout_alignParentRight="true" />
+        <SeekBar android:id="@android:id/progress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:max="90" android:minHeight="10.0dip" android:layout_below="@android:id/text1" android:layout_centerInParent="true" style="@android:style/Widget.DeviceDefault.SeekBar" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@android:id/text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

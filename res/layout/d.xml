@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/n" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.skyolin.helper.preferences.colorpicker.ColorPickerView android:id="@id/o" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/p" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="right" android:id="@id/q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/q" android:layout_weight="0.0" />
+        <EditText android:id="@id/r" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="10" android:maxLength="6" android:digits="0123456789ABCDEFabcdef" android:layout_weight="1.0" android:inputType="textCapCharacters" />
+        <Button android:id="@id/s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/l" android:layout_weight="0.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/t" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_margin="5.0dip">
+        <com.skyolin.helper.preferences.colorpicker.ColorPanelView android:id="@id/u" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="0.5" />
+        <TextView android:textSize="30.0dip" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:text="@string/n" />
+        <com.skyolin.helper.preferences.colorpicker.ColorPanelView android:id="@id/v" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="0.5" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a">取消</string>
+    <string name="b">确认强行关闭</string>
+    <string name="c">确认</string>
+    <string name="d">关于</string>
+    <string name="e">模块已启用</string>
+    <string name="f">添加</string>
+    <string name="g">防检测设置</string>
+    <string name="h">防检测列表</string>
+    <string name="i">Painel Nano</string>
+    <string name="j">Painel Nano</string>
+    <string name="k">程序列表</string>
+    <string name="l">应用</string>
+    <string name="m">(点击打开详细设置)</string>
+    <string name="n">➙</string>
+    <string name="o">不再提醒</string>
+    <string name="p">下次提醒</string>
+    <string name="q">颜色代码</string>
+    <string name="r">默认值</string>
+    <string name="s">注意: Xposed中模块还未激活!</string>
+    <string name="t">完全关闭</string>
+    <string name="u">关闭</string>
+    <string name="v">正常关闭</string>
+    <string name="w">隐藏标题栏</string>
+    <string name="x">最大化</string>
+    <string name="y">最小化</string>
+    <string name="z">重置</string>
+    <string name="a0">移动与调整</string>
+    <string name="a1">还原</string>
+    <string name="a2">显示标题栏</string>
+    <string name="a3">"拖曳此处移动窗口
+拖曳右下角调整大小
+点击左边的勾完成操作"</string>
+    <string name="a4">透明度</string>
+    <string name="a5">程序设置</string>
+    <string name="a6">帮助</string>
+    <string name="a7">开发者 TikTok：@douglasreis.dev</string>
+    <string name="a8">打开 TikTok</string>
+    <string name="a9">注意: 需要重启安卓!</string>
+    <string name="a_">左上角</string>
+    <string name="aa">默认(0,0)</string>
+    <string name="ab">中间顶部</string>
+    <string name="ac">右上角</string>
+    <string name="ad">左边中间</string>
+    <string name="ae">正中央</string>
+    <string name="af">右边中间</string>
+    <string name="ag">左下角</string>
+    <string name="ah">中间底部</string>
+    <string name="ai">右下角</string>
+    <string name="aj">强制自动</string>
+    <string name="ak">默认</string>
+    <string name="al">强制横屏</string>
+    <string name="am">强制竖屏</string>
+    <string name="an">"第一个复选框表示是否想将APP添加进列表
+
+第二个复选框表示是否想强制APP以窗口化方式打开
+
+强制APP以窗口化方式打开, 表示无论从哪里打开,都是窗口化.
+不强制, 那么只有从浮窗里打开,才是窗口化"</string>
+    <string name="ao">如果APP内容显示不全, 请开启此项</string>
+    <string name="ap">重载资源</string>
+    <string name="aq">程序的DPI.0表示使用默认值. -1表示不更改</string>
+    <string name="ar">DPI</string>
+    <string name="as">"新列入的应用程序(游戏)需要强制关闭以使更改生效。
+
+您可以点击应用程序图标来打开此应用程序的信息。之后请点击强行停止。"</string>
+    <string name="at">打开应用程序信息时发生了一个错误。</string>
+    <string name="au">选择一个APP阻止获取ROOT权限和检测设备是否ROOT</string>
+    <string name="av">程序列表</string>
+    <string name="aw">悬浮按钮的透明度</string>
+    <string name="ax">透明度</string>
+    <string name="ay">悬浮按钮的高度</string>
+    <string name="az">高度</string>
+    <string name="b0">悬浮按钮相关设置</string>
+    <string name="b1">悬浮按钮</string>
+    <string name="b2">悬浮按钮的宽度</string>
+    <string name="b3">宽度</string>
+    <string name="b4">强制程序以窗口化方式打开</string>
+    <string name="b5">强制窗口化</string>
+    <string name="b6">程序的DPI. 0表示不更改</string>
+    <string name="b7">默认DPI</string>
+    <string name="b8">弹出窗口的宽度值</string>
+    <string name="b9">默认高度</string>
+    <string name="b_">标题栏, 按钮, 边框设置</string>
+    <string name="ba">移动与调整</string>
+    <string name="bb">弹出窗口的宽度值。</string>
+    <string name="bc">默认宽度</string>
+    <string name="bd">设置窗口默认的大小和DPI。</string>
+    <string name="be">窗口默认设置</string>
+    <string name="bf">调整窗口弹出时的初始位置。</string>
+    <string name="bg">弹出窗口位置</string>
+    <string name="bh">弹出窗口的高度值。0表示使用默认值</string>
+    <string name="bi">高度</string>
+    <string name="bj">将标题栏隐藏到右下角(长按右下角弹出菜单)</string>
+    <string name="bk">隐藏标题栏</string>
+    <string name="bl">主要设置</string>
+    <string name="bm">悬浮窗口的边框宽度。</string>
+    <string name="bn">边框宽度</string>
+    <string name="bo">自动为标题栏设置颜色.</string>
+    <string name="bp">智能颜色</string>
+    <string name="bq">自定义标题栏的颜色.</string>
+    <string name="br">彩色标题栏</string>
+    <string name="bs">调整悬浮窗口的大小时，实时改变窗口大小(可能降低效率)</string>
+    <string name="bt">实时调整窗口</string>
+    <string name="bu">手动为标题栏设置颜色</string>
+    <string name="bv">自定义颜色</string>
+    <string name="bw">允许移动和动态调整大小。</string>
+    <string name="bx">移动与调整</string>
+    <string name="by">强制修改屏幕旋转方向</string>
+    <string name="bz">屏幕旋转</string>
+    <string name="c0">防止系统将程序清理, 不保证有效</string>
+    <string name="c1">防止关闭(测试项)</string>
+    <string name="c2">显示悬浮按钮</string>
+    <string name="c3">悬浮按钮</string>
+    <string name="c4">设置标题栏的高度</string>
+    <string name="c5">标题栏</string>
+    <string name="c6">右下角三角形的透明度</string>
+    <string name="c7">三角形透明度</string>
+    <string name="c8">长按右下角隐藏标题栏</string>
+    <string name="c9">开启长按功能</string>
+    <string name="c_">右下角三角形按钮的大小</string>
+    <string name="ca">三角形按钮</string>
+    <string name="cb">"新列入的应用程序需要强制关闭以使更改生效。
+
+(你可以在浮窗里长按程序图标来强制关闭APP以使更改生效)"</string>
+    <string name="cc">选择一个打开为悬浮模式的应用程序列表。</string>
+    <string name="cd">程序列表</string>
+    <string name="ce">弹出窗口的宽度值。0表示使用默认值</string>
+    <string name="cf">宽度</string>
+    <string name="cg">保存</string>
+</resources>
